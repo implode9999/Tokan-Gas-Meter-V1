@@ -13,7 +13,7 @@ The app polls once every 30 seconds while Codex is running. It reads files under
 
 ## Install
 
-For the easiest install, download the latest release zip from GitHub, unzip it, then run:
+For the easiest install, download `dist/Tokan-Gas-Meter-V1.zip` from GitHub, unzip it, then run:
 
 ```powershell
 .\install-codex-launch.ps1
