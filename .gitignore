@@ -1,0 +1,7 @@
+bin/
+dist/
+.playwright-mcp/
+*.log
+*.user
+*.suo
+token-watch-snip.png
